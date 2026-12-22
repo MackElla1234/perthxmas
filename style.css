@@ -1,0 +1,43 @@
+body{
+	background-image:url("winterbg.jpg");
+	background-color:powderblue;
+	font-family:arial;
+	text-align:left;
+}
+
+h1,h3{
+	background-color:crimson;
+	color:white;font-family: "IM Fell English SC", serif;
+  font-weight: 400;
+  font-style: large;
+
+}
+
+a{
+	 font-size:18px;
+	 color:crimson;
+
+ }
+ 
+ a:hover{
+	 color:white;
+	 background-color:mediumturquoise;
+ }
+ 
+ .top{
+	 background-color:crimson;
+	 
+ }
+ 
+ .bottom{
+	 background-color:mediumturquoise;
+	 
+ }
+
+
+p {
+  font-family: "IM Fell English SC", serif;
+  font-weight: 400;
+  font-style: large;
+}
+
